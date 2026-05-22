@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        XPrinter common vendor IDs (decimal):
+        0x0FE6 = 4070  → XP-58, XP-80, XP-N160 (most models)
+        0x1504 = 5380  → Some newer XPrinter models
+        0x0483 = 1155  → STM32 USB (some XPrinter internals)
+        0x04B8 = 1208  → Epson-compatible models
+
+        To find your exact IDs: run `adb shell lsusb` with printer connected,
+        or check the device list in the app's scan screen.
+    -->
+    <usb-device vendor-id="4070" />
+    <usb-device vendor-id="5380" />
+    <usb-device vendor-id="1155" />
+    <usb-device vendor-id="1208" />
+</resources>
